@@ -1,0 +1,17 @@
+PROJECTO-SKETCHUP/
+│
+├── 01_MODELO_ORIGINAL/
+│   ├── Projecto.skp
+│   ├── Projecto.obj
+│   └── Projecto.stl
+│
+├── 02_MATERIAIS/
+│   ├── Projecto.mtl
+│   └── Texturas/
+│
+├── 03_REFERENCIAS/
+│   └── Fotografias/
+│
+├── 04_RENDERIZACOES/
+│
+└── README.md
